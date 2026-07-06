@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TinyTV Converter
+Comment=Convert videos for TinyCircuits TinyTV 2, Mini, and DIY Kit
+Exec=/home/fr/projects/tinytv-converter/.venv/bin/tinytv-converter-gui
+Icon=video-x-generic
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+Keywords=tinytv;tinycircuits;convert;video;
