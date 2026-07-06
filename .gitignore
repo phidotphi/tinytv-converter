@@ -1,0 +1,40 @@
+node_modules/
+
+# Secrets — every .env variant except the template
+.env*
+!.env.example
+
+# Database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build / dist
+dist/
+build/
+.next/
+out/
+
+# Backups, cookie jars, ad-hoc dumps
+*.bak
+*.backup
+*COOKIE*
+*.cookies
+
+# OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
