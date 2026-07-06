@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinytv-converter"
+version = "1.0.0"
+description = "Linux port of the TinyCircuits TinyTV Converter: convert video for TinyTV 2, TinyTV Mini, and TinyTV DIY Kit"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+gui = ["PySide6"]
+dev = ["pytest"]
+
+[project.scripts]
+tinytv-convert = "tinytv_converter.cli:main"
+
+[project.gui-scripts]
+tinytv-converter-gui = "tinytv_converter.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["tinytv_converter*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

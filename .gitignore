@@ -38,3 +38,6 @@ out/
 *.swp
 .idea/
 .vscode/
+.venv/
+__pycache__/
+*.egg-info/
